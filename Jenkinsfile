@@ -11,7 +11,7 @@ stages {
 stage('Checkout') {
 steps {
 git branch: 'main',
-url: 'https://github.com/SinchanaS18/lab5/new/main'
+url: 'https://github.com/SinchanaS18/lab5.git'
 }
 }
 
