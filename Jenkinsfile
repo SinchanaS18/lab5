@@ -2,7 +2,7 @@ pipeline {
 agent any
 
 environment {
-DOCKER_IMAGE = 'sinchanas2026/exp5:latest'
+DOCKER_IMAGE = 'sinchanas2026/exp5'
 DOCKER_CREDENTIALS = 'dockerhub_credentials'
 }
 
